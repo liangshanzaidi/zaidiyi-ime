@@ -8,11 +8,11 @@
 
 | 平台 | 文件 | 大小 |
 |---|---|---|
-| Android 8.0+ | [APK](https://github.com/agzl66/zaidiyi-ime/releases/download/v2.3.0/zaidiyi-ime-android-v2.3.0.apk) | 约 19 MB |
-| macOS 13+ | [DMG](https://github.com/agzl66/zaidiyi-ime/releases/download/v2.3.0/zaidiyi-ime-macos-v2.3.0.dmg) | 约 18 MB |
-| Windows 内测 | [EXE 安装包](https://github.com/agzl66/zaidiyi-ime/releases/download/v2.3.0/zaidiyi-ime-windows-setup-v2.3.0.exe) | 约 37 MB |
+| Android 8.0+ | [APK](https://github.com/liangshanzaidi/zaidiyi-ime/releases/download/v2.3.0/zaidiyi-ime-android-v2.3.0.apk) | 约 19 MB |
+| macOS 13+ | [DMG](https://github.com/liangshanzaidi/zaidiyi-ime/releases/download/v2.3.0/zaidiyi-ime-macos-v2.3.0.dmg) | 约 18 MB |
+| Windows 内测 | [EXE 安装包](https://github.com/liangshanzaidi/zaidiyi-ime/releases/download/v2.3.0/zaidiyi-ime-windows-setup-v2.3.0.exe) | 约 37 MB |
 
-全部版本与安装提示见 [Releases](https://github.com/agzl66/zaidiyi-ime/releases/tag/v2.3.0)。
+全部版本与安装提示见 [Releases](https://github.com/liangshanzaidi/zaidiyi-ime/releases/tag/v2.3.0)。
 
 ## 安装提示
 
@@ -24,7 +24,7 @@ Windows：双击安装包；若出现 SmartScreen，点「更多信息 → 仍�
 
 ## 公众号
 
-<img src="https://github.com/agzl66/zaidiyi-ime/raw/main/ic_wechat_qr.jpg" width="180" alt="微信扫一扫关注公众号：凉山在地">
+<img src="https://github.com/liangshanzaidi/zaidiyi-ime/raw/main/ic_wechat_qr.jpg" width="180" alt="微信扫一扫关注公众号：凉山在地">
 
 微信扫一扫关注公众号：**凉山在地**
 
